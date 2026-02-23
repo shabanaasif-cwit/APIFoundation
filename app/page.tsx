@@ -17,7 +17,7 @@ export default function WelcomePage() {
           
           <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
-              href="/dashboard/projects"
+              href="/project"
               className="w-full sm:w-auto rounded-full bg-black px-8 py-4 text-sm font-bold text-white hover:bg-slate-800 transition-all shadow-lg"
             >
               Get Started
